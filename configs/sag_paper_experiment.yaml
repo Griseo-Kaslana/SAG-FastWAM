@@ -1,0 +1,25 @@
+# Fast-WAM paper settings for reference. Evaluation commands use sim_libero.yaml,
+# sim_libero_plus.yaml, and sim_robotwin.yaml rather than loading this file.
+paper:
+  seed: 42
+  coupling_process_noise_seed: 43
+  coupling_acceptance_seed: 44
+  default_num_inference_steps: 10
+  num_inference_steps_sweep: [5, 10, 20]
+  sigma_shift: 5.0
+  libero_plus_task_fraction: 0.15
+  libero_plus_task_seed: 42
+  libero_plus_task_count: 1506
+  robotwin_task_manifest: configs/sag_paper_robotwin_tasks.yaml
+
+libero:
+  fastwam:
+    replan_steps: 10
+    residual: {window_size: 4, threshold: 0.05}
+    coupling: {window_size: 4, lambda: 0.1, draft_mode: frozen_clean_action, reuse_rejected_clean_action: true}
+
+robotwin:
+  fastwam:
+    replan_steps: 24
+    residual: {window_size: 8, threshold: 0.1}
+    coupling: {window_size: 4, lambda: 0.1, lambda_last_step: 0.01, draft_mode: frozen_clean_action, reuse_rejected_clean_action: true}

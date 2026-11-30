@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use the SAG integration for FastWAM, please cite the SAG paper and FastWAM."
+title: "SAG-FastWAM"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/Griseo-Kaslana/SAG-FastWAM"
+authors:
+  - name: "Lingkun Xiu"
+license: MIT
+keywords:
+  - speculative sampling
+  - world action models
+  - robot learning
+  - FastWAM
